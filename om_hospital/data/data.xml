@@ -1,0 +1,8 @@
+
+<odoo>
+   <record id="patient_sam" model="hospital.patient">
+    <field name="name">sam</field>
+    <field name="age">30</field>
+</record>
+
+</odoo>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="menu_hospital_root"
+              name="HMS"
+              web_icon="om_hospital,static/description/icon_2.png"
+              sequence="35"/>
+
+    <menuitem id="menu_frontdesk"
+              name="Front Desk"
+              parent="menu_hospital_root" />
+
+    <menuitem id="menu_biling"
+              name="Biling"
+              parent="menu_hospital_root" />
+
+    <menuitem id="menu_demo"
+              name="Demo"
+              parent="menu_hospital_root"
+              action="action_hospital_readonly_patient1"/>
+
+
+    <menuitem id="menu_patients"
+              name="patients"
+              parent="menu_frontdesk"
+              action="action_hospital_patient" />
+
+
+    <menuitem id="menu_patients_readonly"
+              name="view patients"
+              parent="menu_frontdesk"
+              action="action_hospital_readonly_patient" />
+
+    <menuitem id="menu_appoinment"
+              name="Appoinment"
+              parent="menu_frontdesk"
+              action="action_hospital_appoinment" />
+
+
+    <menuitem id="menu_appoinment_line"
+              name="Appoinment Lines"
+              parent="menu_frontdesk"
+              action="action_hospital_appoinment_lines" />
+
+    <menuitem id="menu_configuration"
+              name="Configuration"
+              sequence="100"
+              groups="om_hospital.group_hospital_doctors"
+              parent="menu_hospital_root"
+           />
+
+    <menuitem id="menu_patient_tag"
+              name="Tags"
+              parent="menu_configuration"
+              action="action_patient_tag" />
+
+    <menuitem id="menu_invoice"
+              name="Invoice"
+              action="account.action_move_out_invoice_type"
+              parent="menu_biling" />
+
+    <menuitem id="menu_payment"
+              name="Payment"
+              action="account.action_account_payments"
+              parent="menu_biling" />
+
+
+
+
+
+
+</odoo>

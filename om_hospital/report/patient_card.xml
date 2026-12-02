@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <template id="patients_card_template">
+<!--        use of all one by one page miss single page one data and second page next data-->
+<!--&lt;!&ndash;            <t t-foreach="docs" t-as="o">&ndash;&gt;-->
+
+        <t t-call="web.basic_layout">
+
+            <t t-foreach="docs" t-as="o">
+
+                <div class="page">
+                    <h2>Patient Report</h2>
+
+                    <p><b>Name:</b> <span t-field="o.name"/></p>
+                    <p><b>Age:</b> <span t-field="o.age"/></p>
+                    <p><b>Gender:</b> <span t-field="o.gender"/></p>
+
+                    <t t-if="o.date_of_birth">
+                        <p><b>DOB:</b> <span t-field="o.date_of_birth"/></p>
+                    </t>
+
+                    <t t-else="">
+                        <p>DOB not available</p>
+                    </t>
+
+                </div>
+
+            </t>
+
+        </t>
+
+    </template>
+</odoo>

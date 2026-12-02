@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <template id="patient_report_template">
+        <t t-call="web.external_layout">
+             <main>
+            <t t-foreach="docs" t-as="doc">
+
+                <div class="page">
+                    <h2>Patient Reporlt</h2>
+                    <p><b>Name:</b> <span t-field="doc.name"/></p>
+                    <p><b>Age:</b> <span t-field="doc.age"/></p>
+                    <p><b>Gender:</b> <span t-field="doc.gender"/></p>
+
+                    <t t-if="doc.date_of_birth">
+                        <p><b>DOB:</b> <span t-field="doc.date_of_birth"/></p>
+                    </t>
+
+                    <t t-else="">
+                        <p>DOB not available</p>
+                    </t>
+
+                </div>
+
+            </t>
+            </main>
+        </t>
+
+    </template>
+</odoo>

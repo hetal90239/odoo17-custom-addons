@@ -1,0 +1,717 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* om_hospital
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-02 15:30+0000\n"
+"PO-Revision-Date: 2026-04-02 15:30+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.patient_report_template
+msgid "<b>Age:</b>"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.patient_report_template
+msgid "<b>DOB:</b>"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.patient_report_template
+msgid "<b>Gender:</b>"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.patient_report_template
+msgid "<b>Name:</b>"
+msgstr ""
+
+#. module: om_hospital
+#: model:mail.template,body_html:om_hospital.email_template_patient
+msgid ""
+"<div class=\"text-center\" style=\"box-sizing:border-box;text-align:center;\">\n"
+"                <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+"                    Dear patients\n"
+"                    <span t-field=\"object.name\"></span>\n"
+"                </p>\n"
+"                <img src=\"static/description/icon.png\" style=\"box-sizing:border-box;vertical-align:middle;width:65px;height:65px;object-fit:cover;\" alt=\"img\" width=\"65\" height=\"65\">\n"
+"\n"
+"            </div><t t-set=\"abc\" t-value=\"100\"></t><p style=\"margin:0px 0 0px 0;box-sizing:border-box;margin-bottom: 0px;\">\n"
+"                <span t-out=\"abc\"></span>\n"
+"                </p><t t-set=\"a\" t-value=\"object\"></t><p style=\"margin:0px 0 0px 0;box-sizing:border-box;margin-bottom: 0px;\">\n"
+"                <span t-out=\"a.name\"></span></p><p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">Dear patient,</p><p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">This is temporary email you received from Odoo V17 community version.</p><p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">Thank You,</p><p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">Name:\n"
+"                    <span t-field=\"object.name\"></span>\n"
+"                </p><t t-if=\"object.date_of_birth\">\n"
+"                    <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">Patient Birthday:\n"
+"                        <span t-field=\"object.date_of_birth\"></span>\n"
+"\n"
+"\n"
+"                    </p>\n"
+"                </t><t t-else=\"\">\n"
+"                   <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+"                        Patient Birthday is Not Available\n"
+"                   </p>\n"
+"                </t><t t-if=\"object.id==1\">\n"
+"                    <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+"                        1\n"
+"                    </p>\n"
+"                </t><t t-elif=\"object.id in (2,3,4,5)\">\n"
+"                    <p t-out=\"object.id\" style=\"margin:0px 0 16px 0;box-sizing:border-box;\">\n"
+"\n"
+"                    </p>\n"
+"                </t><t t-else=\"\">\n"
+"                    <p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">id out of index</p>\n"
+"                </t><t t-foreach=\"object.tag_ids\" t-as=\"tag_ids\">\n"
+"                    <span t-out=\"tag_ids_odd\"></span>\n"
+"                    <span t-out=\"tag_ids_even\"></span>\n"
+"                    <span t-out=\"tag_ids_index\"></span> :- <span t-out=\"tag_ids.name\"></span> <br>\n"
+"\n"
+"                </t><p style=\"margin:0px 0 16px 0;box-sizing:border-box;\">Name:\n"
+"                    <span t-out=\"'Hello ' + object.name\"></span>\n"
+"                </p>"
+msgstr ""
+"<div class=\"text-center\">\n"
+"    <p>\n"
+"        प्रिय रोगी\n"
+"        <span t-field=\"object.name\"/>\n"
+"    </p>\n"
+"\n"
+"    <img src=\"/your_module_name/static/description/icon.png\"\n"
+"         style=\"width:65px;height:65px;object-fit:cover;\"\n"
+"         alt=\"img\"/>\n"
+"</div>\n"
+"\n"
+"<t t-set=\"abc\" t-value=\"100\"/>\n"
+"<span t-out=\"abc\"/><br/>\n"
+"\n"
+"<t t-set=\"a\" t-value=\"object\"/>\n"
+"<span t-out=\"a.name\"/><br/>\n"
+"\n"
+"<p>यह अस्थायी ईमेल है जो आपको Odoo V17 समुदाय संस्करण से प्राप्त हुआ है।</p>\n"
+"<p>धन्यवाद,</p>\n"
+"\n"
+"<p>\n"
+"    Name:\n"
+"    <span t-field=\"object.name\"/>\n"
+"</p>\n"
+"\n"
+"<t t-if=\"object.date_of_birth\">\n"
+"    <p>\n"
+"       रोगी का जन्मदिन:\n"
+"        <span t-field=\"object.date_of_birth\"/>\n"
+"    </p>\n"
+"</t>\n"
+"<t t-else=\"\">\n"
+"    <p>रोगी का जन्मदिन उपलब्ध नहीं है</p>\n"
+"</t>\n"
+"\n"
+"<t t-if=\"object.id == 1\">\n"
+"    <p>1</p>\n"
+"</t>\n"
+"<t t-elif=\"object.id in (2,3,4,5)\">\n"
+"    <p>\n"
+"        <span t-out=\"object.id\"/>\n"
+"    </p>\n"
+"</t>\n"
+"<t t-else=\"\">\n"
+"    <p>आईडी सूचकांक से बाहर</p>\n"
+"</t>\n"
+"\n"
+"<t t-foreach=\"object.tag_ids\" t-as=\"tag\">\n"
+"    <span t-out=\"tag_index\"/> :-\n"
+"    <span t-out=\"tag.name\"/><br/>\n"
+"</t>\n"
+"\n"
+"<p>\n"
+"    Name:\n"
+"    <span t-out=\"'नमस्ते ' + object.name\"/>\n"
+"</p>\n"
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__message_needaction
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__age
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__age
+msgid "Age"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.actions.act_window,name:om_hospital.action_hospital_appoinment
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment_lines__appoinment_id
+#: model:ir.ui.menu,name:om_hospital.menu_appoinment
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_form
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_tree
+msgid "Appoinment"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.actions.act_window,name:om_hospital.action_hospital_appoinment_lines
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__appoinment_lines_ids
+#: model:ir.ui.menu,name:om_hospital.menu_appoinment_line
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_lines_tree
+msgid "Appoinment Lines"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__appoinment_ids
+msgid "Appoinments"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_account_bank_statement_line__appointment_id
+#: model:ir.model.fields,field_description:om_hospital.field_account_move__appointment_id
+#: model:ir.model.fields,field_description:om_hospital.field_account_payment__appointment_id
+msgid "Appointment"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.ui.menu,name:om_hospital.menu_Appointment
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_search
+msgid "Appointments"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__message_attachment_count
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.ui.menu,name:om_hospital.menu_biling
+msgid "Biling"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields.selection,name:om_hospital.selection__hospital_appoinment__state__cancel
+msgid "Cancelled"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.ui.menu,name:om_hospital.menu_configuration
+msgid "Configuration"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields.selection,name:om_hospital.selection__hospital_appoinment__state__confired
+msgid "Confired"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.actions.act_window,name:om_hospital.action_create_appointment
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_create_appointment_form
+msgid "Create Appointment"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model,name:om_hospital.model_create_appointment_wizard
+msgid "Create Appointment Wizard"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.ui.menu,name:om_hospital.Create_Appointment
+msgid "Create Appointments"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_create_appointment_form
+msgid "Create New Appointment"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.actions.act_window,help:om_hospital.action_hospital_appoinment
+#: model_terms:ir.actions.act_window,help:om_hospital.action_hospital_appoinment_lines
+#: model_terms:ir.actions.act_window,help:om_hospital.action_hospital_patient
+#: model_terms:ir.actions.act_window,help:om_hospital.action_hospital_readonly_patient
+msgid "Create a new patient"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.actions.act_window,help:om_hospital.action_patient_tag
+msgid "Create a new patient tag"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_create_appointment_wizard__create_uid
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__create_uid
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment_lines__create_uid
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__create_uid
+#: model:ir.model.fields,field_description:om_hospital.field_patient_tag__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_create_appointment_wizard__create_date
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__create_date
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment_lines__create_date
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__create_date
+#: model:ir.model.fields,field_description:om_hospital.field_patient_tag__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__date_of_birth
+msgid "DOB"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.patient_report_template
+msgid "DOB not available"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__date_appoinment
+msgid "Date Appoinment"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__date_of_birth
+msgid "Date of Birth"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_create_appointment_wizard__display_name
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__display_name
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment_lines__display_name
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__display_name
+#: model:ir.model.fields,field_description:om_hospital.field_patient_tag__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: om_hospital
+#: model:res.groups,name:om_hospital.group_hospital_doctors
+msgid "Doctors"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields.selection,name:om_hospital.selection__hospital_appoinment__state__done
+msgid "Done"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields.selection,name:om_hospital.selection__hospital_appoinment__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__email
+msgid "Email"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields.selection,name:om_hospital.selection__hospital_patient__gender__female
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_search
+msgid "Female"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__message_follower_ids
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__message_partner_ids
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.ui.menu,name:om_hospital.menu_frontdesk
+msgid "Front Desk"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__gender
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_readonly_search
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_search
+msgid "Gender"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_search
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_readonly_search
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_search
+msgid "Group By"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__is_guardian
+msgid "Guardian"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.ui.menu,name:om_hospital.menu_hospital_root
+msgid "HMS"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__has_message
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.module.category,name:om_hospital.module_category_om_hospital
+msgid "Hospital"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model,name:om_hospital.model_hospital_appoinment
+msgid "Hospital Appoinment"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model,name:om_hospital.model_hospital_appoinment_lines
+msgid "Hospital Appoinment Lines"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_create_appointment_wizard__id
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__id
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment_lines__id
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__id
+#: model:ir.model.fields,field_description:om_hospital.field_patient_tag__id
+msgid "ID"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,help:om_hospital.field_hospital_appoinment__message_needaction
+#: model:ir.model.fields,help:om_hospital.field_hospital_patient__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,help:om_hospital.field_hospital_appoinment__message_has_error
+#: model:ir.model.fields,help:om_hospital.field_hospital_appoinment__message_has_sms_error
+#: model:ir.model.fields,help:om_hospital.field_hospital_patient__message_has_error
+#: model:ir.model.fields,help:om_hospital.field_hospital_patient__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.ui.menu,name:om_hospital.menu_invoice
+msgid "Invoice"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__message_is_follower
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_search
+msgid "JoinedFilter"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model,name:om_hospital.model_account_move
+msgid "Journal Entry"
+msgstr "जर्नल एंट्री"
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_create_appointment_wizard__write_uid
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__write_uid
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment_lines__write_uid
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__write_uid
+#: model:ir.model.fields,field_description:om_hospital.field_patient_tag__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_create_appointment_wizard__write_date
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__write_date
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment_lines__write_date
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__write_date
+#: model:ir.model.fields,field_description:om_hospital.field_patient_tag__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_form
+msgid "Lines"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields.selection,name:om_hospital.selection__hospital_patient__gender__male
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_search
+msgid "Male"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__message_has_error
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__message_ids
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__is_minor
+msgid "Minor"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_create_appointment_wizard__name
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__name
+#: model:ir.model.fields,field_description:om_hospital.field_patient_tag__name
+msgid "Name"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__note
+msgid "Note"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__message_needaction_counter
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__message_has_error_counter
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,help:om_hospital.field_hospital_appoinment__message_needaction_counter
+#: model:ir.model.fields,help:om_hospital.field_hospital_patient__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,help:om_hospital.field_hospital_appoinment__message_has_error_counter
+#: model:ir.model.fields,help:om_hospital.field_hospital_patient__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields.selection,name:om_hospital.selection__hospital_appoinment__state__ongoing
+msgid "Ongoing"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_form
+msgid "Other Info"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_search
+msgid "Patient"
+msgstr ""
+
+#. module: om_hospital
+#: model:mail.template,subject:om_hospital.email_template_patient
+msgid "Patient Details"
+msgstr ""
+
+#. module: om_hospital
+#: model:mail.template,name:om_hospital.email_template_patient
+msgid "Patient Email Template"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model,name:om_hospital.model_hospital_patient
+msgid "Patient Master"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.patient_report_template
+msgid "Patient Report"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model,name:om_hospital.model_patient_tag
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_patient_tag_tree
+msgid "Patient Tag"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.actions.act_window,name:om_hospital.action_patient_tag
+msgid "Patient.Tag"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.ui.menu,name:om_hospital.menu_payment
+msgid "Payment"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_form
+msgid "Print Report"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment_lines__product_id
+msgid "Product"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment_lines__qty
+msgid "Quantity"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__rating_ids
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__rating_ids
+msgid "Ratings"
+msgstr ""
+
+#. module: om_hospital
+#: model:res.groups,name:om_hospital.group_hospital_receptionist
+msgid "Receptionist"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__reference
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__appointment_ref
+msgid "Reference"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__message_has_sms_error
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_patient_tag__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__state
+msgid "State"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__tag_ids
+#: model:ir.ui.menu,name:om_hospital.menu_patient_tag
+msgid "Tags"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__total_qty
+msgid "Total Quantity"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__website_message_ids
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,help:om_hospital.field_hospital_appoinment__website_message_ids
+#: model:ir.model.fields,help:om_hospital.field_hospital_patient__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_patient__weight
+msgid "Weight"
+msgstr ""
+
+#. module: om_hospital
+#. odoo-python
+#: code:addons/om_hospital/models/patient.py:0
+#, python-format
+msgid ""
+"You cannot delete this patient now.\n"
+" Appointment exits for this patient: %s"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_create_appointment_form
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_form
+msgid "cancel"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_form
+msgid "confirm"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_form
+msgid "done"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_form
+msgid "ongoing"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.model.fields,field_description:om_hospital.field_create_appointment_wizard__patient_id
+#: model:ir.model.fields,field_description:om_hospital.field_hospital_appoinment__patient_id
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_search
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_form
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_readonly_form
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_readonly_search
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_readonly_tree
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_search
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_patient_tree
+msgid "patient"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.actions.report,name:om_hospital.report_patients_details
+msgid "patient Detail"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.actions.report,name:om_hospital.report_patients_card
+msgid "patient card"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.actions.act_window,name:om_hospital.action_hospital_patient
+#: model:ir.ui.menu,name:om_hospital.menu_patients
+msgid "patients"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_form
+msgid "record set operation"
+msgstr ""
+
+#. module: om_hospital
+#: model_terms:ir.ui.view,arch_db:om_hospital.view_hospital_appoinment_form
+msgid "send Email"
+msgstr ""
+
+#. module: om_hospital
+#: model:res.groups,comment:om_hospital.group_hospital_receptionist
+msgid "this user will have access to appointment"
+msgstr ""
+
+#. module: om_hospital
+#: model:res.groups,comment:om_hospital.group_hospital_doctors
+msgid "this user will have access to patients details"
+msgstr ""
+
+#. module: om_hospital
+#: model:ir.actions.act_window,name:om_hospital.action_hospital_readonly_patient
+#: model:ir.ui.menu,name:om_hospital.menu_patients_readonly
+msgid "view patients"
+msgstr ""

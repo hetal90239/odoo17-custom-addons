@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data>
+        <record id="email_template_patient" model="mail.template">
+            <field name="name">Patient Email Template</field>
+            <field name="model_id" ref="om_hospital.model_hospital_patient"/>
+            <field name="subject">Patient Details</field>
+            <field name="email_from">{{user.email or ''}}</field>
+            <field name="email_to">{{object.email or ''}}</field>
+            <field name="partner_to">{{object.write_uid.partner_id.id}}</field>
+<!--            <field name="report_template" ref="modulename.action"/>-->
+<!--            <field name="report_name" > patient_{{object.name}}_name</field>-->
+            <field name="lang">{{object.name}}</field>
+
+            <field name="body_html" type="html">
+                <div class="text-center">
+                <p>
+                    Dear patients
+                    <span t-field="object.name"/>
+                </p>
+                <img src="static/description/icon.png"
+                    style="width:65px;height:65px;object-fit:cover;"
+                             alt="img"/>
+
+            </div>
+                <t t-set="abc" t-value="100"></t>
+                <span t-out="abc"/>
+                <t t-set="a" t-value="object"/>
+                <span t-out="a.name"/><br/>
+                <p>Dear patient,</p>
+                <p>This is temporary email you received from Odoo V17 community version.</p>
+                <p>Thank You,</p>
+
+                <p>Name:
+                    <span t-field="object.name"/>
+                </p>
+                <t t-if="object.date_of_birth">
+                    <p>Patient Birthday:
+                        <span t-field="object.date_of_birth"/>
+
+
+                    </p>
+                </t>
+
+                <t t-else="">
+                   <p>
+                        Patient Birthday is Not Available
+                   </p>
+                </t>
+
+                <t t-if="object.id==1">
+                    <p>
+                        1
+                    </p>
+                </t>
+                <t t-elif="object.id in (2,3,4,5)">
+                    <p t-out="object.id">
+
+                    </p>
+                </t>
+                <t t-else="">
+                    <p>id out of index</p>
+                </t>
+
+                <t t-foreach ="object.tag_ids" t-as="tag_ids">
+                    <span t-out="tag_ids_odd"/>
+                    <span t-out="tag_ids_even"/>
+                    <span t-out="tag_ids_index"/> :- <span t-out="tag_ids.name"/> <br/>
+
+                </t>
+
+                <p>Name:
+                    <span t-out="'Hello ' + object.name"/>
+                </p>
+
+
+            </field>
+
+
+        </record>
+
+    </data>
+
+</odoo>
